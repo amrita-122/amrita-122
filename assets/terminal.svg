@@ -17,7 +17,7 @@ text{font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#c9d1d9
 <g class="l" style="animation-delay:.2s"><text x="28" y="74"><tspan class="p">~ $</tspan> whoami</text></g>
 <g class="l" style="animation-delay:.8s"><text x="28" y="102"><tspan class="n">Amrita Sood</tspan>  <tspan class="b" dx="12">AI engineer and software developer</tspan></text></g>
 <g class="l" style="animation-delay:1.5s"><text x="28" y="142"><tspan class="p">~ $</tspan> cat rule.txt</text></g>
-<g class="l" style="animation-delay:2.1s"><text x="28" y="170" class="o">Every system I build has one part whose job is to say no.</text></g>
+<g class="l" style="animation-delay:2.1s"><text x="28" y="170" class="o">reliable systems that solve problems. </text></g>
 <g class="l" style="animation-delay:2.8s"><text x="28" y="210"><tspan class="p">~ $</tspan> ./ship --without-evals</text></g>
 <g class="l" style="animation-delay:3.5s"><text x="28" y="238"><tspan class="r">refused:</tspan> measure it first <tspan class="c">█</tspan></text></g>
 </svg>
