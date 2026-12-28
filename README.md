@@ -1,6 +1,6 @@
 <img src="assets/terminal.svg" alt="Terminal: Amrita Sood, AI engineer and software developer. I build reliable systems that solve problems" width="100%">
 
-Hi, I'm Amrita. I build software with LLMs in it, and I don't trust the LLM. I spent a year of undergraduate research breaking RAG systems, so now I write the tests before the feature and publish the weak spots next to the good numbers.
+Hi, I'm Amrita. I build software with LLMs in it, and I don't trust the LLM. I spent a year of undergraduate research breaking RAG systems, so now I write the tests before the feature and publish the weak spots next to the good numbers. 
 
 I finished my Bachelor of Computer Information Systems at the University of the Fraser Valley in 2026. I live in Abbotsford, BC, and I'm looking for a software or AI engineering role in Canada.
 
